@@ -806,6 +806,238 @@
             margin: 0 auto 10px;
         }
 
+        /* --- Reviews --- */
+        .reviews-container {
+            background: rgba(255, 255, 255, 0.96);
+            border: 1px solid rgba(139, 69, 19, 0.15);
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+            margin: 0 auto;
+            max-width: 1100px;
+            padding: 40px;
+        }
+
+        .reviews-header {
+            margin: 0 auto 32px;
+            max-width: 650px;
+            text-align: center;
+        }
+
+        .reviews-header i {
+            color: var(--crimson-red);
+            font-size: 2.6rem;
+            margin-bottom: 12px;
+        }
+
+        .reviews-header h2 {
+            color: var(--dark-saddle-brown);
+            font-family: 'Lora', serif;
+            font-size: 2.6rem;
+            margin-bottom: 10px;
+        }
+
+        .reviews-header p {
+            color: #696969;
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+        }
+
+        .reviews-layout {
+            align-items: start;
+            display: grid;
+            gap: 30px;
+            grid-template-columns: minmax(280px, 0.85fr) minmax(0, 1.4fr);
+        }
+
+        .review-form-panel,
+        .reviews-list-panel {
+            background: #FFF9F1;
+            border: 1px solid rgba(205, 133, 63, 0.25);
+            border-radius: 16px;
+            padding: 26px;
+        }
+
+        .review-form-panel h3,
+        .reviews-list-header h3 {
+            color: var(--dark-saddle-brown);
+            font-family: 'Lora', serif;
+            font-size: 1.45rem;
+            margin-bottom: 20px;
+        }
+
+        .review-field {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin-bottom: 18px;
+        }
+
+        .review-field label {
+            color: #5C4B3C;
+            font-size: 0.92rem;
+            font-weight: 600;
+        }
+
+        .review-field input,
+        .review-field textarea {
+            background: #FFFFFF;
+            border: 1px solid #D4C1A8;
+            border-radius: 10px;
+            color: #333;
+            font: inherit;
+            outline: none;
+            padding: 12px 14px;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease;
+            width: 100%;
+        }
+
+        .review-field textarea {
+            min-height: 130px;
+            resize: vertical;
+        }
+
+        .review-field input:focus,
+        .review-field textarea:focus {
+            border-color: var(--primary-brown);
+            box-shadow: 0 0 0 3px rgba(205, 133, 63, 0.16);
+        }
+
+        .rating-picker {
+            display: flex;
+            gap: 4px;
+        }
+
+        .rating-star {
+            background: transparent;
+            border: 0;
+            color: #C6B7A6;
+            cursor: pointer;
+            font-size: 1.65rem;
+            line-height: 1;
+            padding: 2px;
+            transition: color 0.2s ease, transform 0.2s ease;
+        }
+
+        .rating-star:hover,
+        .rating-star.active {
+            color: var(--gold);
+        }
+
+        .rating-star:hover {
+            transform: translateY(-2px);
+        }
+
+        .review-submit-button {
+            background: linear-gradient(45deg, var(--primary-brown), var(--dark-saddle-brown));
+            border: 0;
+            border-radius: 10px;
+            box-shadow: 0 6px 14px rgba(139, 69, 19, 0.22);
+            color: white;
+            cursor: pointer;
+            font: inherit;
+            font-weight: 600;
+            padding: 13px 18px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            width: 100%;
+        }
+
+        .review-submit-button:hover {
+            box-shadow: 0 9px 18px rgba(139, 69, 19, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .review-form-message {
+            font-size: 0.88rem;
+            margin-top: 14px;
+            min-height: 1.3em;
+        }
+
+        .review-form-message.success {
+            color: #2E7D32;
+        }
+
+        .review-form-message.error {
+            color: #B22222;
+        }
+
+        .reviews-list-header {
+            align-items: center;
+            display: flex;
+            gap: 12px;
+            justify-content: space-between;
+            margin-bottom: 18px;
+        }
+
+        .reviews-list-header h3 {
+            margin: 0;
+        }
+
+        .review-count {
+            background: #F1E0C8;
+            border-radius: 999px;
+            color: var(--dark-saddle-brown);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 5px 10px;
+        }
+
+        .reviews-list {
+            display: grid;
+            gap: 14px;
+            max-height: 510px;
+            overflow-y: auto;
+            padding-right: 4px;
+        }
+
+        .review-card {
+            background: #FFFFFF;
+            border: 1px solid #E7D6BF;
+            border-left: 4px solid var(--primary-brown);
+            border-radius: 10px;
+            padding: 18px;
+        }
+
+        .review-card-header {
+            align-items: center;
+            display: flex;
+            gap: 12px;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .reviewer-name {
+            color: var(--dark-saddle-brown);
+            font-family: 'Lora', serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+        }
+
+        .review-stars {
+            color: var(--gold);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+
+        .review-card p {
+            color: #5C4B3C;
+            line-height: 1.6;
+            margin-bottom: 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .review-date {
+            color: #8B7B6A;
+            font-size: 0.8rem;
+        }
+
+        .reviews-empty {
+            color: #7A634E;
+            font-style: italic;
+            padding: 28px 12px;
+            text-align: center;
+        }
+
 
         /* --- Sanskriti Sync Specific Styles (Integrated) --- */
         .sanskriti-sync-wrapper {
@@ -2050,6 +2282,14 @@
                 padding: 30px;
             }
 
+            .reviews-container {
+                padding: 30px;
+            }
+
+            .reviews-layout {
+                grid-template-columns: 1fr;
+            }
+
             .itihaas-title-card h2 {
                 font-size: 2.5rem;
             }
@@ -2386,6 +2626,20 @@
             .itihaas-reimagined-container {
                 padding: 20px;
                 border-radius: 15px;
+            }
+
+            .reviews-container {
+                border-radius: 15px;
+                padding: 20px;
+            }
+
+            .reviews-header h2 {
+                font-size: 2rem;
+            }
+
+            .review-form-panel,
+            .reviews-list-panel {
+                padding: 18px;
             }
 
             .itihaas-title-card h2 {
@@ -2775,6 +3029,9 @@
                     <button class="nav-tab" data-tab="itihaas-reimagined" onclick="switchTab('itihaas-reimagined')">
                         <i class="fas fa-book-open"></i> Itihaas Reimagined
                     </button>
+                    <button class="nav-tab" data-tab="reviews" onclick="switchTab('reviews')">
+                        <i class="fas fa-star"></i> Reviews
+                    </button>
                     <button class="nav-tab" data-tab="mantrarth" onclick="switchTab('mantrarth')">
                         <i class="fas fa-om"></i> Mantrarth
                     </button>
@@ -3009,6 +3266,58 @@
                 </div>
             </div>
 
+            <!-- Reviews Content -->
+            <div id="reviews-content" class="tab-content">
+                <div class="reviews-container">
+                    <div class="reviews-header">
+                        <i class="fas fa-heart"></i>
+                        <h2>Share Your Experience</h2>
+                        <p>Your feedback helps Namastey AI grow into a better cultural learning companion.</p>
+                    </div>
+
+                    <div class="reviews-layout">
+                        <section class="review-form-panel" aria-labelledby="review-form-title">
+                            <h3 id="review-form-title">Write a Review</h3>
+                            <form id="reviewForm">
+                                <div class="review-field">
+                                    <label for="reviewerName">Your name</label>
+                                    <input id="reviewerName" type="text" maxlength="60" placeholder="Enter your name" required>
+                                </div>
+
+                                <div class="review-field">
+                                    <label>Your rating</label>
+                                    <div class="rating-picker" role="radiogroup" aria-label="Choose a rating">
+                                        <button class="rating-star" type="button" data-rating="1" role="radio" aria-checked="false" aria-label="1 star"><i class="fas fa-star"></i></button>
+                                        <button class="rating-star" type="button" data-rating="2" role="radio" aria-checked="false" aria-label="2 stars"><i class="fas fa-star"></i></button>
+                                        <button class="rating-star" type="button" data-rating="3" role="radio" aria-checked="false" aria-label="3 stars"><i class="fas fa-star"></i></button>
+                                        <button class="rating-star" type="button" data-rating="4" role="radio" aria-checked="false" aria-label="4 stars"><i class="fas fa-star"></i></button>
+                                        <button class="rating-star" type="button" data-rating="5" role="radio" aria-checked="false" aria-label="5 stars"><i class="fas fa-star"></i></button>
+                                    </div>
+                                </div>
+
+                                <div class="review-field">
+                                    <label for="reviewMessage">Your feedback</label>
+                                    <textarea id="reviewMessage" maxlength="600" placeholder="Tell us what you enjoyed or what we can improve." required></textarea>
+                                </div>
+
+                                <button class="review-submit-button" type="submit">
+                                    <i class="fas fa-paper-plane"></i> Post Review
+                                </button>
+                                <p id="reviewFormMessage" class="review-form-message" role="status"></p>
+                            </form>
+                        </section>
+
+                        <section class="reviews-list-panel" aria-labelledby="reviews-list-title">
+                            <div class="reviews-list-header">
+                                <h3 id="reviews-list-title">Community Reviews</h3>
+                                <span id="reviewCount" class="review-count">0 reviews</span>
+                            </div>
+                            <div id="reviewsList" class="reviews-list" aria-live="polite"></div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+
             <!-- Mantrarth Content (NEWLY ADDED) -->
             <div id="mantrarth-content" class="tab-content">
                 <div class="mantrarth-container">
@@ -3230,6 +3539,8 @@
 
             if (tabId === 'culture-match') { // This is now Sanskriti Sync
                 sanskritiResetQuiz();
+            } else if (tabId === 'reviews') {
+                prepareReviewsTab();
             } else if (tabId === 'mantrarth') { // Initialize Mantrarth
                 displayMantraList();
                 stopMantraAudio(); // Stop any playing audio when switching tabs
@@ -3439,6 +3750,156 @@
             narrativeResult.classList.remove('active');
             itihaasLoading.style.display = 'none';
         });
+
+        // --- Reviews Logic ---
+        const reviewForm = document.getElementById('reviewForm');
+        const reviewerNameInput = document.getElementById('reviewerName');
+        const reviewMessageInput = document.getElementById('reviewMessage');
+        const reviewRatingButtons = document.querySelectorAll('.rating-star');
+        const reviewFormMessage = document.getElementById('reviewFormMessage');
+        const reviewsList = document.getElementById('reviewsList');
+        const reviewCount = document.getElementById('reviewCount');
+        const reviewStorageKey = 'namastey-ai-reviews';
+
+        let selectedReviewRating = 0;
+        let reviews = loadReviews();
+
+        function loadReviews() {
+            try {
+                const savedReviews = JSON.parse(localStorage.getItem(reviewStorageKey));
+                if (!Array.isArray(savedReviews)) return [];
+
+                return savedReviews.filter(review =>
+                    review &&
+                    typeof review.name === 'string' &&
+                    typeof review.message === 'string' &&
+                    Number.isInteger(review.rating) &&
+                    review.rating >= 1 &&
+                    review.rating <= 5 &&
+                    typeof review.createdAt === 'string'
+                );
+            } catch (error) {
+                console.warn('Unable to load saved reviews.', error);
+                return [];
+            }
+        }
+
+        function saveReviews() {
+            try {
+                localStorage.setItem(reviewStorageKey, JSON.stringify(reviews));
+            } catch (error) {
+                console.warn('Unable to save reviews locally.', error);
+            }
+        }
+
+        function updateRatingPicker(rating) {
+            selectedReviewRating = rating;
+            reviewRatingButtons.forEach(button => {
+                const isSelected = Number(button.dataset.rating) <= rating;
+                button.classList.toggle('active', isSelected);
+                button.setAttribute('aria-checked', String(Number(button.dataset.rating) === rating));
+            });
+        }
+
+        function formatReviewDate(dateString) {
+            const date = new Date(dateString);
+            if (Number.isNaN(date.getTime())) return 'Just now';
+            return new Intl.DateTimeFormat('en-IN', { dateStyle: 'medium' }).format(date);
+        }
+
+        function createReviewCard(review) {
+            const card = document.createElement('article');
+            card.className = 'review-card';
+
+            const header = document.createElement('div');
+            header.className = 'review-card-header';
+
+            const name = document.createElement('span');
+            name.className = 'reviewer-name';
+            name.textContent = review.name;
+
+            const stars = document.createElement('span');
+            stars.className = 'review-stars';
+            stars.setAttribute('aria-label', `${review.rating} out of 5 stars`);
+            for (let index = 1; index <= 5; index++) {
+                const star = document.createElement('i');
+                star.className = index <= review.rating ? 'fas fa-star' : 'far fa-star';
+                star.setAttribute('aria-hidden', 'true');
+                stars.appendChild(star);
+            }
+
+            const message = document.createElement('p');
+            message.textContent = review.message;
+
+            const date = document.createElement('span');
+            date.className = 'review-date';
+            date.textContent = formatReviewDate(review.createdAt);
+
+            header.append(name, stars);
+            card.append(header, message, date);
+            return card;
+        }
+
+        function renderReviews() {
+            reviewsList.replaceChildren();
+            reviewCount.textContent = `${reviews.length} ${reviews.length === 1 ? 'review' : 'reviews'}`;
+
+            if (reviews.length === 0) {
+                const emptyState = document.createElement('p');
+                emptyState.className = 'reviews-empty';
+                emptyState.textContent = 'No reviews yet. Be the first to share your experience.';
+                reviewsList.appendChild(emptyState);
+                return;
+            }
+
+            reviews.forEach(review => reviewsList.appendChild(createReviewCard(review)));
+        }
+
+        function prepareReviewsTab() {
+            if (!reviewerNameInput.value && currentUsername !== 'User') {
+                reviewerNameInput.value = currentUsername;
+            }
+            renderReviews();
+        }
+
+        reviewRatingButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                updateRatingPicker(Number(button.dataset.rating));
+                reviewFormMessage.textContent = '';
+                reviewFormMessage.className = 'review-form-message';
+            });
+        });
+
+        reviewForm.addEventListener('submit', event => {
+            event.preventDefault();
+
+            const name = reviewerNameInput.value.trim();
+            const message = reviewMessageInput.value.trim();
+
+            if (!selectedReviewRating) {
+                reviewFormMessage.textContent = 'Please select a star rating.';
+                reviewFormMessage.className = 'review-form-message error';
+                return;
+            }
+
+            if (!name || !message) return;
+
+            reviews.unshift({
+                name,
+                message,
+                rating: selectedReviewRating,
+                createdAt: new Date().toISOString()
+            });
+            saveReviews();
+            renderReviews();
+
+            reviewForm.reset();
+            updateRatingPicker(0);
+            reviewFormMessage.textContent = 'Thank you. Your review has been shared.';
+            reviewFormMessage.className = 'review-form-message success';
+        });
+
+        renderReviews();
 
         // --- Sanskriti Sync Logic (Integrated) ---
         const sanskritiQuizScreen = document.getElementById('sanskritiQuizScreen');
